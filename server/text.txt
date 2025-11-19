@@ -1,0 +1,6 @@
+// Note: Your Browser works only GET methods
+// chrome , edge , brave , fox , comet
+
+// To learn all http methods 
+
+// there is toll?platform name
